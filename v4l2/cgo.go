@@ -1,8 +1,6 @@
 package v4l2
 
 /*
-#cgo linux CFLAGS: -isystem /usr/include
-
 #include <linux/videodev2.h>
 #include <linux/v4l2-controls.h>
 #include <linux/v4l2-common.h>
